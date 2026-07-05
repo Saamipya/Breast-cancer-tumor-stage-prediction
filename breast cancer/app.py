@@ -38,7 +38,7 @@ def main():
         if prediction[0] == 1:
             st.error("The patient has a malignant tumor.")
         else:
-            st.success("The patient has a benign tumor.",color="green")
+            st.success("The patient has a benign tumor.")
 
 if __name__ == "__main__":
     main()
